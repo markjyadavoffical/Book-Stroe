@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "book stroe with marn stack teach",
+  "keywords": [
+    "marn",
+    "stack",
+    "project",
+    "book",
+    "stroe"
+  ],
+  "license": "ISC",
+  "author": "mark j yadav",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
